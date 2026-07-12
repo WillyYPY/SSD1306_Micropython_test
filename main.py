@@ -1,3 +1,8 @@
+# SSD1306 OLED Display Driver
+# Author: Willy
+# Date: 2023-08-01
+# Version: 1.0
+# License: MIT
 from machine import I2C, Pin
 import framebuf
 import time
